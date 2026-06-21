@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Handmade crochet, cozy knit baby blankets, wearables, and custom gifts from Blossom & Thread Crochet.">
+  <meta name="theme-color" content="#fffaf4">
+  <title>Blossom & Thread Crochet | Handmade with care</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="home">
+    <div class="announcement">
+      <span aria-hidden="true">✿</span>
+      Handmade crochet and knit pieces from the USA
+      <span aria-hidden="true">✿</span>
+    </div>
+    <div class="nav-shell">
+      <a class="brand" href="#home" aria-label="Blossom and Thread Crochet, home">
+        <img class="brand-logo" src="assets/brand-logo.jpg" alt="" width="80" height="80">
+        <span><strong>Blossom &amp; Thread</strong><small>Handmade crochet &amp; cozy knit gifts</small></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="menu-icon" aria-hidden="true"></span><span class="sr-only">Open menu</span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <a href="#home">Home</a><a href="#shop">Shop</a><a href="#custom-orders">Custom Orders</a>
+        <a href="#estimator">Price Estimator</a><a href="#care">Care Guide</a>
+        <a href="#studio">Studio Tools</a><a href="#contact">Contact</a>
+        <a class="button button-small" href="https://www.etsy.com/shop/blossomthreadcrochet" target="_blank" rel="noopener noreferrer">Shop Etsy <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero section-pad" aria-labelledby="hero-title">
+      <div class="hero-glow glow-one" aria-hidden="true"></div><div class="hero-glow glow-two" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <p class="eyebrow"><span class="eyebrow-line"></span>Small-batch, handmade work</p>
+          <h1 id="hero-title">Handmade crochet and knit pieces, <em>made to be used.</em></h1>
+          <p class="hero-lead">Baby blankets, crochet wearables, bags, rugs, and custom gifts from Blossom &amp; Thread Crochet.</p>
+          <div class="button-row">
+            <a class="button" href="https://www.etsy.com/shop/blossomthreadcrochet" target="_blank" rel="noopener noreferrer">Shop on Etsy <span aria-hidden="true">↗</span></a>
+            <a class="button button-ghost" href="#custom-orders">Request a custom piece <span aria-hidden="true">↓</span></a>
+          </div>
+          <ul class="trust-row" aria-label="Shop details">
+            <li><span aria-hidden="true">⌂</span> Handmade in the USA</li>
+            <li><span aria-hidden="true">♡</span> Made-to-order options</li>
+            <li><a href="https://www.instagram.com/blossomthreadcrochet/" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">◎</span> @blossomthreadcrochet</a></li>
+          </ul>
+        </div>
+
+        <div class="hero-art reveal" aria-label="Featured chunky baby blanket placeholder">
+          <div class="hero-card">
+            <div class="hero-card-top"><span class="mini-label">Featured piece</span><span class="stitched-heart" aria-hidden="true">♡</span></div>
+            <div class="blanket-visual">
+              <img src="assets/blanket-green-full.jpg" alt="Handmade chunky green and cream baby blanket" width="1080" height="1350">
+            </div>
+            <div class="hero-card-copy">
+              <div><p>Chunky Baby Blanket</p><span>Soft yarn • Cozy texture • Gift-ready</span></div>
+              <strong>Made to order</strong>
+            </div>
+          </div>
+          <div class="yarn-ball yarn-pink" aria-hidden="true"><i></i><i></i><i></i></div>
+          <div class="hero-flower" aria-hidden="true"><i></i><i></i><i></i><i></i><b></b></div>
+          <p class="love-note"><span aria-hidden="true">✦</span> Made one piece at a time</p>
+        </div>
+      </div>
+      <div class="thread-divider" aria-hidden="true"><span></span><i>✿</i><span></span></div>
+    </section>
+
+    <section class="shop section-pad" id="shop" aria-labelledby="shop-title">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow centered">Current work &amp; custom options</p>
+          <h2 id="shop-title">Blankets, wearables, and home pieces</h2>
+          <p>Browse listed products and examples of past work. Custom colors and variations are available when materials and timing allow.</p>
+        </div>
+        <div class="shop-tools" aria-label="Product controls">
+          <div class="filter-scroll" id="product-filters" role="group" aria-label="Filter products">
+            <button class="filter-button active" type="button" data-filter="All" aria-pressed="true">All</button>
+            <button class="filter-button" type="button" data-filter="Baby Blankets" aria-pressed="false">Baby Blankets</button>
+            <button class="filter-button" type="button" data-filter="Wearables" aria-pressed="false">Wearables</button>
+            <button class="filter-button" type="button" data-filter="Home Decor" aria-pressed="false">Home Decor</button>
+            <button class="filter-button" type="button" data-filter="Custom" aria-pressed="false">Custom</button>
+            <button class="filter-button" type="button" data-filter="Made to Order" aria-pressed="false">Made to Order</button>
+            <button class="filter-button" type="button" data-filter="Available" aria-pressed="false">Available</button>
+          </div>
+          <div class="search-sort">
+            <label class="search-box"><span class="sr-only">Search products</span><span aria-hidden="true">⌕</span><input id="product-search" type="search" placeholder="Search pieces, colors…"></label>
+            <label class="select-box"><span class="sr-only">Sort products</span><select id="product-sort"><option value="featured">Featured</option><option value="low">Price: Low to High</option><option value="high">Price: High to Low</option><option value="made">Made-to-order first</option></select></label>
+          </div>
+        </div>
+        <p class="result-count" id="result-count" aria-live="polite"></p>
+        <div class="product-grid" id="product-grid"></div>
+        <div class="empty-products" id="empty-products" hidden><span aria-hidden="true">🧶</span><h3>No pieces found</h3><p>Try a different search or filter.</p><button class="text-button" id="clear-product-search" type="button">Clear filters</button></div>
+      </div>
+    </section>
+
+    <section class="lookbook section-pad" id="lookbook" aria-labelledby="lookbook-title">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow centered">Fresh from the studio</p>
+          <h2 id="lookbook-title">Made by hand, seen up close</h2>
+          <p>Finished pieces, yarn textures, and close-up details from recent work.</p>
+        </div>
+        <div class="lookbook-grid">
+          <figure class="lookbook-item lookbook-tall reveal"><img src="assets/crochet-tote-model.jpg" alt="Model carrying a handmade cream crochet tote outdoors" loading="lazy" width="1080" height="1350"><figcaption>A lightweight crochet tote</figcaption></figure>
+          <figure class="lookbook-item reveal"><img src="assets/blanket-pink-striped.jpg" alt="Close-up of a soft pink and cream striped chunky blanket" loading="lazy" width="1080" height="1350"><figcaption>Pink stripes in chunky yarn</figcaption></figure>
+          <figure class="lookbook-item reveal"><img src="assets/floral-crochet-rug.jpg" alt="Cream crochet rug with two pink floral details" loading="lazy" width="1080" height="1350"><figcaption>Flowers stitched into the details</figcaption></figure>
+          <figure class="lookbook-item lookbook-wide reveal"><img src="assets/blanket-yellow-trim.jpg" alt="Cream handmade blanket with a warm yellow crochet border" loading="lazy" width="1080" height="1350"><figcaption>Cream blanket with a yellow border</figcaption></figure>
+          <figure class="lookbook-item reveal"><img src="assets/cat-crochet-bag.jpg" alt="Cream crochet cat-shaped crossbody bag with pink whiskers" loading="lazy" width="1080" height="1350"><figcaption>Cat-shaped crossbody bag</figcaption></figure>
+          <figure class="lookbook-item reveal"><img src="assets/pink-crochet-tote-outdoors.jpg" alt="Pink chunky crochet tote held outdoors" loading="lazy" width="1080" height="1350"><figcaption>Pink tote in chunky yarn</figcaption></figure>
+        </div>
+
+        <div class="reels-heading reveal"><div><p class="eyebrow">Studio clips</p><h3>See the texture and finish</h3></div><p>Short videos of recent pieces.</p></div>
+        <div class="reel-grid">
+          <figure class="reel-card reveal"><video controls muted playsinline preload="metadata" poster="assets/blanket-blue.jpg"><source src="assets/studio-blanket-reel.mp4" type="video/mp4">Your browser does not support embedded video.</video><figcaption><strong>Blanket details</strong><span>Yarn and finish</span></figcaption></figure>
+          <figure class="reel-card reveal"><video controls muted playsinline preload="metadata" poster="assets/floral-crochet-rug.jpg"><source src="assets/floral-rug-reel.mp4" type="video/mp4">Your browser does not support embedded video.</video><figcaption><strong>Floral rug</strong><span>A closer studio look</span></figcaption></figure>
+          <figure class="reel-card reveal"><video controls muted playsinline preload="metadata" poster="assets/blanket-green-detail.jpg"><source src="assets/green-blanket-reel.mp4" type="video/mp4">Your browser does not support embedded video.</video><figcaption><strong>Chunky blanket</strong><span>Texture in motion</span></figcaption></figure>
+          <figure class="reel-card reveal"><video controls muted playsinline preload="metadata" poster="assets/crochet-tote-model.jpg"><source src="assets/crochet-tote-reel.mp4" type="video/mp4">Your browser does not support embedded video.</video><figcaption><strong>Crochet tote</strong><span>Shape and scale</span></figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="etsy-callout section-pad">
+      <div class="container etsy-panel reveal">
+        <div class="etsy-bloom" aria-hidden="true"><i></i><i></i><i></i><i></i><b></b></div>
+        <div><p class="eyebrow">The official shop</p><h2>See current listings on Etsy</h2><p>Purchase ready-to-ship and listed pieces through Etsy. For a different color, size, or item, send a custom request here.</p></div>
+        <a class="button button-cream" href="https://www.etsy.com/shop/blossomthreadcrochet" target="_blank" rel="noopener noreferrer">Visit Blossom &amp; Thread on Etsy <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+
+    <section class="custom section-pad" id="custom-orders" aria-labelledby="custom-title">
+      <div class="container">
+        <div class="section-heading split-heading reveal">
+          <div><p class="eyebrow">Made-to-order options</p><h2 id="custom-title">Start a custom project</h2></div>
+          <p>Choose an item, color, and size, or share a reference. We’ll confirm what is practical before work begins.</p>
+        </div>
+        <div class="process-grid">
+          <article class="process-card reveal"><span class="step-number">01</span><span class="step-icon" aria-hidden="true">✎</span><h3>Share the details</h3><p>Send the item, colors, size, reference photos, and preferred date.</p></article>
+          <article class="process-card reveal"><span class="step-number">02</span><span class="step-icon" aria-hidden="true">◌</span><h3>Get a quote &amp; timeline</h3><p>We’ll confirm yarn availability, final pricing, and a thoughtful timeline.</p></article>
+          <article class="process-card reveal"><span class="step-number">03</span><span class="step-icon" aria-hidden="true">♡</span><h3>Production begins</h3><p>Your piece is made, checked, and prepared for pickup or shipping.</p></article>
+        </div>
+        <div class="custom-ideas reveal">
+          <div>
+            <p class="eyebrow">Project examples</p><h3>Ideas for a custom order</h3>
+            <ul class="idea-list"><li>Baby blanket in a custom color</li><li>Gift blanket for a baby shower</li><li>Brazil-inspired crochet wearable</li><li>Small crochet rug</li><li>Cozy home decor piece</li><li>Matching handmade gift set</li><li>Custom color yarn project</li></ul>
+          </div>
+          <div class="custom-action">
+            <div id="selected-product-note" class="selected-product" hidden aria-live="polite"><span>Asking about</span><strong id="selected-product-name"></strong><button type="button" id="clear-selected-product" aria-label="Clear selected product">×</button></div>
+            <!-- TODO: Replace this placeholder with the real Google Form link. -->
+            <a class="button button-wide" href="https://forms.gle/REPLACE_ME" target="_blank" rel="noopener noreferrer">Open custom order form <span aria-hidden="true">↗</span></a>
+            <p><span aria-hidden="true">✿</span> Custom availability depends on yarn, timing, and current order volume.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="estimator section-pad" id="estimator" aria-labelledby="estimator-title">
+      <div class="container estimator-grid">
+        <div class="estimator-intro reveal"><p class="eyebrow">Plan a project</p><h2 id="estimator-title">Price estimate</h2><p>Select the item, size, and options for a starting estimate. Final pricing is confirmed after yarn and pattern details are reviewed.</p><div class="estimator-doodle" aria-hidden="true"><div class="yarn-ball yarn-lavender"><i></i><i></i><i></i></div><span></span></div></div>
+        <form class="tool-card estimator-form" id="estimator-form">
+          <div class="form-grid">
+            <label>Item type<select id="estimate-item"><option value="40">Baby blanket — $40</option><option value="45">Custom baby blanket — $45</option><option value="30">Crochet crop top — $30</option><option value="35">Small crochet rug — $35</option><option value="15">Small accessory — $15</option><option value="25">Custom gift item — $25</option></select></label>
+            <label>Size<select id="estimate-size"><option value="0">Small — +$0</option><option value="10">Medium — +$10</option><option value="20">Large — +$20</option></select></label>
+            <label>Complexity<select id="estimate-complexity"><option value="0">Simple — +$0</option><option value="8">Color changes — +$8</option><option value="18">Detailed pattern — +$18</option><option value="30">Fully custom design — +$30</option></select></label>
+            <label>Extra colors <small>$3 each</small><input id="estimate-colors" type="number" min="0" max="20" value="0" inputmode="numeric"></label>
+            <label>Shipping estimate<select id="estimate-shipping"><option value="0">Local pickup — $0</option><option value="6">Standard shipping — $6</option><option value="12">Larger package — $12</option></select></label>
+            <label>Quantity<input id="estimate-quantity" type="number" min="1" max="50" value="1" inputmode="numeric" required></label>
+          </div>
+          <label class="check-label"><input id="estimate-rush" type="checkbox"><span aria-hidden="true"></span><strong>Rush order</strong><small>Adds 25% before shipping</small></label>
+        </form>
+        <aside class="estimate-result reveal" aria-labelledby="estimate-total-label">
+          <p class="eyebrow">Your estimate</p><div class="estimate-lines" id="estimate-lines"></div>
+          <div class="estimate-total"><span id="estimate-total-label">Estimated total</span><strong id="estimate-total">$0.00</strong></div>
+          <p class="fine-print">This is only an estimate. Final price depends on yarn, sizing, pattern details, and availability.</p>
+          <button class="button button-wide" id="copy-estimate" type="button">Copy estimate <span aria-hidden="true">⧉</span></button><p class="copy-status" id="estimate-copy-status" role="status"></p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="care section-pad" id="care" aria-labelledby="care-title">
+      <div class="container">
+        <div class="section-heading reveal"><p class="eyebrow centered">Washing &amp; storage</p><h2 id="care-title">Care guide</h2><p>Use gentle washing and low heat to protect the yarn, shape, and surface texture.</p></div>
+        <div class="care-grid">
+          <article class="care-card reveal"><span class="care-icon" aria-hidden="true">☁</span><h3>Chunky baby blankets</h3><dl><div><dt>Wash</dt><dd>Cold, gentle cycle or hand wash.</dd></div><div><dt>Dry</dt><dd>Lay flat and reshape gently.</dd></div><div><dt>Avoid</dt><dd>Heat, bleach, and wringing.</dd></div></dl><p>Check the yarn label before washing.</p></article>
+          <article class="care-card reveal"><span class="care-icon" aria-hidden="true">♧</span><h3>Crochet wearables</h3><dl><div><dt>Wash</dt><dd>Hand wash in cool water.</dd></div><div><dt>Dry</dt><dd>Lay flat away from sunlight.</dd></div><div><dt>Avoid</dt><dd>Hangers, dryers, and snags.</dd></div></dl><p>Store folded to help retain the shape.</p></article>
+          <article class="care-card reveal"><span class="care-icon" aria-hidden="true">⌂</span><h3>Rugs &amp; home decor</h3><dl><div><dt>Wash</dt><dd>Spot clean or gentle hand wash.</dd></div><div><dt>Dry</dt><dd>Reshape and air dry flat.</dd></div><div><dt>Avoid</dt><dd>Harsh scrubbing and high heat.</dd></div></dl><p>Vacuum gently without a beater bar.</p></article>
+          <article class="care-card reveal"><span class="care-icon" aria-hidden="true">◇</span><h3>Gift pieces</h3><dl><div><dt>Wash</dt><dd>Use mild soap and cool water.</dd></div><div><dt>Dry</dt><dd>Press in a towel; lay flat.</dd></div><div><dt>Avoid</dt><dd>Bleach and fabric softener.</dd></div></dl><p>Include these instructions with the gift.</p></article>
+        </div>
+        <div class="care-generator reveal">
+          <div><p class="eyebrow">Item-specific care</p><h3>Create care instructions</h3><p>Choose the item and yarn type, then copy the recommended care note.</p></div>
+          <form id="care-form" class="care-controls">
+            <label>Item type<select id="care-item"><option value="baby blanket">Baby blanket</option><option value="crochet top">Crochet top</option><option value="rug">Rug</option><option value="handmade gift">Handmade gift</option></select></label>
+            <label>Yarn type<select id="care-yarn"><option value="chunky yarn">Chunky yarn</option><option value="acrylic">Acrylic</option><option value="cotton">Cotton</option><option value="chenille/plush">Chenille / plush</option><option value="wool blend">Wool blend</option></select></label>
+          </form>
+          <div class="care-output"><span aria-hidden="true">✿</span><p id="care-output-text"></p></div>
+          <button class="button button-ghost" id="copy-care" type="button">Copy care instructions <span aria-hidden="true">⧉</span></button><p class="copy-status" id="care-copy-status" role="status"></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="studio section-pad" id="studio" aria-labelledby="studio-title">
+      <div class="container">
+        <div class="studio-heading reveal"><div><p class="eyebrow">Local order helper</p><h2 id="studio-title">Studio Tools</h2><p>Keep non-sensitive order notes organized in this browser.</p></div><div class="local-warning" role="note"><span aria-hidden="true">!</span><p><strong>Local-only helper:</strong> this saves data in this browser only. Do not store addresses, payment info, or sensitive customer details here.</p></div></div>
+        <div class="studio-layout">
+          <form class="tool-card order-form" id="order-form">
+            <div class="form-title"><span aria-hidden="true">＋</span><div><h3>Add an order</h3><p>Only use a nickname and non-sensitive details.</p></div></div>
+            <label>Item name<input id="order-item" type="text" maxlength="80" required placeholder="e.g. Pink baby blanket"></label>
+            <div class="form-grid"><label>Customer nickname only<input id="order-customer" type="text" maxlength="40" required placeholder="e.g. Aunt May"></label><label>Due date<input id="order-date" type="date" required></label></div>
+            <div class="form-grid"><label>Price ($)<input id="order-price" type="number" min="0" step="0.01" required placeholder="40.00" inputmode="decimal"></label><label>Source<select id="order-source"><option>Etsy</option><option>Instagram</option><option>Custom Form</option><option>Friend/Family</option><option>Craft Fair</option></select></label></div>
+            <label>Status<select id="order-status"><option>New</option><option>Quoted</option><option>Paid</option><option>In Progress</option><option>Finished</option><option>Shipped</option><option>Delivered</option></select></label>
+            <label>Non-sensitive notes only<textarea id="order-notes" rows="3" maxlength="240" placeholder="Yarn color, size, or simple reminder…"></textarea></label>
+            <p class="form-error" id="order-error" role="alert"></p><button class="button button-wide" type="submit">Add to order list</button>
+          </form>
+          <div class="orders-panel">
+            <div class="orders-toolbar"><div><h3>Local order list</h3><p id="order-count">0 saved orders</p></div><div><button class="button button-ghost button-small" id="export-orders" type="button">Export CSV</button><button class="text-button danger" id="clear-orders" type="button">Clear all</button></div></div>
+            <div id="orders-list" class="orders-list" aria-live="polite"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="social section-pad" aria-labelledby="social-title">
+      <div class="container social-card reveal">
+        <div class="social-visual" aria-hidden="true"><span class="photo photo-one"></span><span class="photo photo-two"></span><span class="photo photo-three"></span><i>♡</i></div>
+        <div><p class="eyebrow">Recent work</p><h2 id="social-title">Follow new pieces on Instagram</h2><p>See finished orders, color options, and current projects.</p><div class="button-row"><a class="button" href="https://www.instagram.com/blossomthreadcrochet/" target="_blank" rel="noopener noreferrer">Follow @blossomthreadcrochet <span aria-hidden="true">↗</span></a><!-- TODO: Replace REPLACE_ME with the real TikTok handle. --><a class="button button-ghost" href="https://tiktok.com/@REPLACE_ME" target="_blank" rel="noopener noreferrer">TikTok <span aria-hidden="true">↗</span></a></div></div>
+      </div>
+    </section>
+
+    <section class="contact section-pad" id="contact" aria-labelledby="contact-title">
+      <div class="container contact-card reveal">
+        <span class="contact-flower" aria-hidden="true">✿</span><p class="eyebrow centered">Contact</p><h2 id="contact-title">Shop current work or request a custom piece</h2><p>Use Etsy for listed products, Instagram for recent work, or the custom form to describe a project.</p>
+        <div class="contact-links"><a href="https://www.etsy.com/shop/blossomthreadcrochet" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">◇</span><strong>Etsy shop</strong><small>Shop current pieces</small></a><a href="https://www.instagram.com/blossomthreadcrochet/" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">◎</span><strong>Instagram</strong><small>@blossomthreadcrochet</small></a><!-- TODO: Replace this placeholder email. --><a href="mailto:hello@example.com"><span aria-hidden="true">✉</span><strong>Email</strong><small>hello@example.com</small></a><!-- TODO: Replace with the real Google Form URL. --><a href="https://forms.gle/REPLACE_ME" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">✎</span><strong>Custom form</strong><small>Describe your project</small></a></div>
+        <p class="availability-note"><span aria-hidden="true">⌂</span> Local pickup and shipping options depend on availability.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-thread" aria-hidden="true"></div>
+    <div class="container footer-grid">
+      <div><a class="brand footer-brand" href="#home"><img class="brand-logo" src="assets/brand-logo.jpg" alt="" width="80" height="80"><span><strong>Blossom &amp; Thread</strong><small>Handmade crochet &amp; cozy knit gifts.</small></span></a></div>
+      <nav aria-label="Footer links"><a href="https://www.etsy.com/shop/blossomthreadcrochet" target="_blank" rel="noopener noreferrer">Etsy ↗</a><a href="https://www.instagram.com/blossomthreadcrochet/" target="_blank" rel="noopener noreferrer">Instagram ↗</a><!-- TODO: Replace with the real Google Form URL. --><a href="https://forms.gle/REPLACE_ME" target="_blank" rel="noopener noreferrer">Custom Form ↗</a></nav>
+    </div>
+    <div class="container footer-bottom"><p>© <span id="current-year"></span> Blossom &amp; Thread Crochet</p><!-- TODO: Replace [Your Name] with your name. --><p>Website gift built by [Your Name]</p></div>
+  </footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
