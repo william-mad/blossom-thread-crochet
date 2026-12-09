@@ -372,3 +372,100 @@ if ("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-mot
 } else {
   $$(".reveal").forEach(element => element.classList.add("visible"));
 }
+
+// Interactive photo lightbox (tap any product, lookbook, or featured photo to zoom)
+const lightbox = $("#lightbox");
+const lightboxImg = $("#lightbox-img");
+const lightboxCaption = $("#lightbox-caption");
+const lightboxPrev = $("#lightbox-prev");
+const lightboxNext = $("#lightbox-next");
+let lightboxItems = [];
+let lightboxIndex = 0;
+let touchStartX = 0;
+
+function showLightboxItem(index) {
+  if (!lightboxItems.length) return;
+  lightboxIndex = (index + lightboxItems.length) % lightboxItems.length;
+  const item = lightboxItems[lightboxIndex];
+  lightboxImg.src = item.src;
+  lightboxImg.alt = item.alt || "";
+  lightboxCaption.textContent = item.caption || "";
+  const multiple = lightboxItems.length > 1;
+  lightboxPrev.hidden = !multiple;
+  lightboxNext.hidden = !multiple;
+}
+
+function openLightbox(items, startIndex = 0) {
+  if (!lightbox || !items.length) return;
+  lightboxItems = items;
+  showLightboxItem(startIndex);
+  if (typeof lightbox.showModal === "function") {
+    if (!lightbox.open) lightbox.showModal();
+  } else {
+    lightbox.setAttribute("open", "");
+  }
+}
+
+function closeLightbox() {
+  if (!lightbox) return;
+  if (typeof lightbox.close === "function" && lightbox.open) lightbox.close();
+  else lightbox.removeAttribute("open");
+}
+
+document.addEventListener("click", event => {
+  const lookbookImg = event.target.closest(".lookbook-item img");
+  if (lookbookImg) {
+    const figures = $$(".lookbook-item");
+    const items = figures.map(fig => {
+      const img = $("img", fig);
+      return { src: img.src, alt: img.alt, caption: $("figcaption", fig)?.textContent.trim() || img.alt };
+    });
+    const idx = figures.indexOf(lookbookImg.closest(".lookbook-item"));
+    openLightbox(items, Math.max(0, idx));
+    return;
+  }
+
+  const productImg = event.target.closest(".product-visual.has-photo img");
+  if (productImg) {
+    const cards = $$(".product-card").filter(card => $(".product-visual.has-photo img", card));
+    const items = cards.map(card => {
+      const img = $(".product-visual.has-photo img", card);
+      const title = $("h3", card)?.textContent.trim() || img.alt;
+      const price = $(".product-price", card)?.textContent.trim();
+      return { src: img.src, alt: img.alt, caption: price ? `${title} — ${price}` : title };
+    });
+    const idx = cards.indexOf(productImg.closest(".product-card"));
+    openLightbox(items, Math.max(0, idx));
+    return;
+  }
+
+  const heroImg = event.target.closest(".blanket-visual img");
+  if (heroImg) {
+    openLightbox([{ src: heroImg.src, alt: heroImg.alt, caption: "Chunky Baby Blanket — Made to order" }], 0);
+  }
+});
+
+$("#lightbox-close")?.addEventListener("click", closeLightbox);
+lightboxPrev?.addEventListener("click", () => showLightboxItem(lightboxIndex - 1));
+lightboxNext?.addEventListener("click", () => showLightboxItem(lightboxIndex + 1));
+
+lightbox?.addEventListener("click", event => {
+  if (event.target === lightbox) closeLightbox();
+});
+
+document.addEventListener("keydown", event => {
+  if (!lightbox?.open) return;
+  if (event.key === "ArrowLeft") showLightboxItem(lightboxIndex - 1);
+  if (event.key === "ArrowRight") showLightboxItem(lightboxIndex + 1);
+});
+
+lightbox?.addEventListener("touchstart", event => {
+  touchStartX = event.changedTouches[0].clientX;
+}, { passive: true });
+
+lightbox?.addEventListener("touchend", event => {
+  const deltaX = event.changedTouches[0].clientX - touchStartX;
+  if (Math.abs(deltaX) > 45 && lightboxItems.length > 1) {
+    showLightboxItem(lightboxIndex + (deltaX < 0 ? 1 : -1));
+  }
+}, { passive: true });
