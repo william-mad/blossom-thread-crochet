@@ -54,7 +54,7 @@
           </ul>
         </div>
 
-        <div class="hero-art reveal" aria-label="Featured chunky baby blanket placeholder">
+        <div class="hero-art reveal" aria-label="Featured chunky baby blanket">
           <div class="hero-card">
             <div class="hero-card-top"><span class="mini-label">Featured piece</span><span class="stitched-heart" aria-hidden="true">♡</span></div>
             <div class="blanket-visual">
@@ -250,6 +250,17 @@
     </div>
     <div class="container footer-bottom"><p>© <span id="current-year"></span> Blossom &amp; Thread Crochet</p><!-- TODO: Replace [Your Name] with your name. --><p>Website gift built by [Your Name]</p></div>
   </footer>
+  <dialog class="lightbox" id="lightbox" aria-label="Photo preview">
+    <div class="lightbox-frame">
+      <button class="lightbox-close" id="lightbox-close" type="button" aria-label="Close photo preview">×</button>
+      <button class="lightbox-nav lightbox-prev" id="lightbox-prev" type="button" aria-label="Previous photo">‹</button>
+      <figure class="lightbox-figure">
+        <img id="lightbox-img" src="" alt="">
+        <figcaption id="lightbox-caption"></figcaption>
+      </figure>
+      <button class="lightbox-nav lightbox-next" id="lightbox-next" type="button" aria-label="Next photo">›</button>
+    </div>
+  </dialog>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 </body>
 </html>
